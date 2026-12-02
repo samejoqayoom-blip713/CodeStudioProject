@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Studio Editor</title>
+    <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="back">←</a>
+    <h2>Code Studio</h2>
+
+    <input
+        type="text"
+        id="projectName"
+        value="My First Project"
+        placeholder="Project name"
+    >
+
+    <button id="saveBtn">💾 Save</button>
+    <button id="runBtn">▶ Run</button>
+</header>
+
+<main class="editor-container">
+
+    <section class="editor-section">
+        <h3>HTML</h3>
+        <textarea id="htmlCode" spellcheck="false"><h1>Hello World!</h1>
+<p>Welcome to Code Studio.</p>
+<button onclick="showMessage()">Click Me</button></textarea>
+    </section>
+
+    <section class="editor-section">
+        <h3>CSS</h3>
+        <textarea id="cssCode" spellcheck="false">body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #EFF6FF;
+}
+
+h1 {
+    color: #2563EB;
+}
+
+button {
+    padding: 10px 18px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}</textarea>
+    </section>
+
+    <section class="editor-section">
+        <h3>JavaScript</h3>
+        <textarea id="jsCode" spellcheck="false">function showMessage() {
+    alert("Welcome to Code Studio!");
+}
+
+console.log("Code Studio is ready!");</textarea>
+    </section>
+
+    <section class="preview-section">
+        <h3>Live Preview</h3>
+        <iframe
+            id="preview"
+            sandbox="allow-scripts"
+            title="Code Preview">
+        </iframe>
+    </section>
+
+    <section class="console-section">
+        <h3>Console</h3>
+        <pre id="consoleOutput">Ready to run your code...</pre>
+    </section>
+
+</main>
+
+<script src="editor.js"></script>
+
+</body>
+</html>

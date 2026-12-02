@@ -1,0 +1,184 @@
+
+/* ===================================
+   CODE STUDIO - LEARNING HUB
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8FAFC;
+    color: #1E293B;
+}
+
+/* HEADER */
+
+.topbar {
+    min-height: 70px;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 5%;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.topbar h2 {
+    color: #2563EB;
+    font-size: 22px;
+    margin-right: auto;
+}
+
+.back {
+    color: #2563EB;
+    text-decoration: none;
+    font-size: 28px;
+}
+
+.home-link {
+    text-decoration: none;
+    color: #2563EB;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+/* COURSES */
+
+.courses h2 {
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    transition: 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.course-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+    margin-bottom: 15px;
+}
+
+.level {
+    display: inline-block;
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.course-card button {
+    width: 100%;
+    padding: 12px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.course-card button:hover {
+    background: #1D4ED8;
+}
+
+/* LEARNING INFO */
+
+.learning-info {
+    margin-top: 40px;
+    padding: 25px;
+    background: #EFF6FF;
+    border-radius: 12px;
+}
+
+.learning-info h2 {
+    color: #1D4ED8;
+    margin-bottom: 10px;
+}
+
+.learning-info p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        padding: 28px;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}

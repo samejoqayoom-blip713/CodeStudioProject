@@ -1,0 +1,10 @@
+{
+  "name": "Code Studio",
+  "short_name": "Code Studio",
+  "description": "Your Coding World",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "orientation": "portrait"
+}

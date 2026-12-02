@@ -1,0 +1,224 @@
+
+/* ===================================
+   CODE STUDIO - LESSON PAGE
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8FAFC;
+    color: #1E293B;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+.topbar {
+    background: white;
+    min-height: 65px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.topbar h2 {
+    color: #2563EB;
+    margin-right: auto;
+}
+
+.topbar span {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.back {
+    text-decoration: none;
+    color: #2563EB;
+    font-size: 28px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+/* LESSON HEADING */
+
+.lesson-heading {
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.level {
+    display: inline-block;
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.lesson-heading h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.lesson-heading p {
+    color: #DBEAFE;
+}
+
+/* LESSON CARDS */
+
+.lesson-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border: 1px solid #E2E8F0;
+    border-radius: 13px;
+}
+
+.lesson-card h2 {
+    color: #1D4ED8;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.lesson-card h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.lesson-card p {
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+/* CODE EXAMPLE */
+
+pre {
+    background: #0F172A;
+    color: #E2E8F0;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+code {
+    font-family: monospace;
+}
+
+/* OUTPUT BOX */
+
+.output {
+    background: #F1F5F9;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #2563EB;
+    padding: 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+    color: #1E293B;
+}
+
+.output h1,
+.output h2 {
+    color: #1E293B;
+}
+
+/* TAG ITEMS */
+
+.tag-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.tag-item code {
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 7px 10px;
+    border-radius: 6px;
+    min-width: 100px;
+}
+
+.tag-item p {
+    margin: 0;
+}
+
+/* PRACTICE */
+
+.practice-note {
+    background: #EFF6FF;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.practice-button,
+.next-lesson button {
+    display: inline-block;
+    background: #2563EB;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.practice-button:hover,
+.next-lesson button:hover {
+    background: #1D4ED8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .lesson-heading {
+        padding: 25px;
+    }
+
+    .lesson-heading h1 {
+        font-size: 25px;
+    }
+
+    .lesson-card {
+        padding: 18px;
+    }
+
+    .tag-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .topbar span {
+        font-size: 12px;
+    }
+}

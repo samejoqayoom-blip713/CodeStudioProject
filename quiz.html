@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Quiz - Code Studio</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="lesson.html" class="back">←</a>
+    <h2>Code Studio</h2>
+    <span>HTML Quiz</span>
+</header>
+
+<main class="container">
+
+    <section class="quiz-heading">
+        <h1>HTML Knowledge Test</h1>
+        <p>Test what you have learned in the HTML lesson.</p>
+        <div class="quiz-info">
+            <span>10 Questions</span>
+            <span>Beginner Level</span>
+        </div>
+    </section>
+
+    <form id="quizForm">
+
+        <div id="questionsContainer"></div>
+
+        <button type="submit" id="submitBtn">
+            Submit Quiz
+        </button>
+
+    </form>
+
+    <section id="result" class="result" hidden>
+        <h2>Your Quiz Result</h2>
+        <p id="score"></p>
+        <div id="explanations"></div>
+
+        <button onclick="location.reload()">
+            Try Again
+        </button>
+    </section>
+
+</main>
+
+<script src="quiz.js"></script>
+
+</body>
+</html>

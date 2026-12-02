@@ -1,0 +1,239 @@
+
+/* ===================================
+   CODE STUDIO - QUIZ DESIGN
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F1F5F9;
+    color: #1E293B;
+}
+
+/* HEADER */
+
+.topbar {
+    background: white;
+    min-height: 65px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.topbar h2 {
+    color: #2563EB;
+    margin-right: auto;
+}
+
+.topbar span {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.back {
+    text-decoration: none;
+    color: #2563EB;
+    font-size: 28px;
+}
+
+/* MAIN */
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+/* QUIZ HEADING */
+
+.quiz-heading {
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.quiz-heading h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.quiz-heading p {
+    color: #DBEAFE;
+}
+
+.quiz-info {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.quiz-info span {
+    background: rgba(255,255,255,0.18);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* QUESTIONS */
+
+.question-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    margin-bottom: 20px;
+}
+
+.question-card h3 {
+    font-size: 17px;
+    margin-bottom: 17px;
+    line-height: 1.6;
+}
+
+.question-number {
+    color: #2563EB;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 9px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background: #EFF6FF;
+    border-color: #93C5FD;
+}
+
+.option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563EB;
+}
+
+.option span {
+    font-size: 14px;
+}
+
+/* SUBMIT BUTTON */
+
+#submitBtn {
+    width: 100%;
+    padding: 15px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submitBtn:hover {
+    background: #1D4ED8;
+}
+
+/* RESULT */
+
+.result {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+    border: 1px solid #E2E8F0;
+}
+
+.result h2 {
+    color: #2563EB;
+    margin-bottom: 15px;
+}
+
+#score {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.explanation-card {
+    padding: 17px;
+    margin-bottom: 15px;
+    border-radius: 9px;
+    background: #F8FAFC;
+    border-left: 4px solid #2563EB;
+}
+
+.explanation-card h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.explanation-card p {
+    margin-top: 8px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.correct-answer {
+    color: #15803D;
+    font-weight: bold;
+}
+
+.wrong-answer {
+    color: #B91C1C;
+    font-weight: bold;
+}
+
+.result button {
+    margin-top: 15px;
+    padding: 13px 20px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .container {
+        width: 93%;
+        margin: 20px auto;
+    }
+
+    .quiz-heading {
+        padding: 23px;
+    }
+
+    .quiz-heading h1 {
+        font-size: 24px;
+    }
+
+    .question-card {
+        padding: 18px;
+    }
+
+    .topbar span {
+        font-size: 12px;
+    }
+}

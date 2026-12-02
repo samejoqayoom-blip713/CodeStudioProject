@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563EB">
+    <title>Code Studio</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">&lt;/&gt;</span>
+            <span>Code Studio</span>
+        </div>
+        <button class="profile-btn" aria-label="Profile">👤</button>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <span class="welcome-tag">YOUR CODING WORLD</span>
+            <h1>Build something amazing.</h1>
+            <p>Learn, code and bring your ideas to life.</p>
+            <button class="primary-btn" onclick="openEditor()">
+                Start Coding →
+            </button>
+        </section>
+
+        <section class="section">
+            <h2>Your Workspace</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card" onclick="openEditor()">
+                    <span class="feature-icon">💻</span>
+                    <h3>Code Editor</h3>
+                    <p>Write and run code</p>
+                </div>
+
+                <div class="feature-card" onclick="openLearn()">
+                    <span class="feature-icon">📚</span>
+                    <h3>Learn Coding</h3>
+                    <p>Explore programming</p>
+                </div>
+
+                <div class="feature-card" onclick="openProjects()">
+                    <span class="feature-icon">📁</span>
+                    <h3>My Projects</h3>
+                    <p>Manage your work</p>
+                </div>
+
+                <div class="feature-card" onclick="openCommunity()">
+                    <span class="feature-icon">🌐</span>
+                    <h3>Community</h3>
+                    <p>Share your projects</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Choose a Language</h2>
+
+            <div class="language-list">
+                <button onclick="selectLanguage('HTML')">HTML</button>
+                <button onclick="selectLanguage('CSS')">CSS</button>
+                <button onclick="selectLanguage('JavaScript')">JavaScript</button>
+                <button onclick="selectLanguage('Python')">Python</button>
+                <button onclick="selectLanguage('Java')">Java</button>
+                <button onclick="selectLanguage('C++')">C++</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Continue Learning</h2>
+            <div class="learning-card">
+                <span>🚀</span>
+                <div>
+                    <h3>Start with HTML</h3>
+                    <p>Learn the basics of web development.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <button class="active" onclick="goHome()">⌂<span>Home</span></button>
+        <button onclick="openLearn()">▤<span>Learn</span></button>
+        <button onclick="openEditor()">⌨<span>Editor</span></button>
+        <button onclick="openProjects()">▣<span>Projects</span></button>
+        <button onclick="openProfile()">♙<span>Profile</span></button>
+    </nav>
+
+    <script src="app.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js")
+        .then(() => console.log("Offline support ready!"))
+        .catch(error => console.log("Service Worker error:", error));
+}
+</script>
+</body>
+</html>
